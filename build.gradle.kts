@@ -1,5 +1,7 @@
 plugins { base }
 allprojects {
+    // Kotlin 2.1 JS tooling may add temporary Node/Yarn repositories.
+    repositories { google(); mavenCentral() }
     group = "it.cryopg.kotlinlab"
     version = "0.1.0-SNAPSHOT"
 }

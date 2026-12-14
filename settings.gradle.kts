@@ -10,10 +10,6 @@ pluginManagement {
         id("com.android.library") version "8.7.3"
     }
 }
-dependencyResolutionManagement {
-    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
-    repositories { google(); mavenCentral() }
-}
 rootProject.name = "CryoPG-KotlinLab"
 include(":kotlin-core")
 project(":kotlin-core").projectDir = file("engineering/kotlin-core")
