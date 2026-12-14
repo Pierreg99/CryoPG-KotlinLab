@@ -1,0 +1,602 @@
+[
+  {
+    "id": 1,
+    "group": "Foundation",
+    "task": "Inventory baseline",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 2,
+    "group": "Foundation",
+    "task": "Record architecture decision",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 3,
+    "group": "Foundation",
+    "task": "Pin Kotlin and Gradle",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 4,
+    "group": "Foundation",
+    "task": "Configure repositories",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 5,
+    "group": "Foundation",
+    "task": "Define module layout",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 6,
+    "group": "Foundation",
+    "task": "Set JVM toolchain",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 7,
+    "group": "Foundation",
+    "task": "Add editor configuration",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 8,
+    "group": "Foundation",
+    "task": "Add ignore rules",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 9,
+    "group": "Foundation",
+    "task": "Define build commands",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 10,
+    "group": "Foundation",
+    "task": "Establish acceptance ledger",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 11,
+    "group": "Core",
+    "task": "Model sealed results",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 12,
+    "group": "Core",
+    "task": "Validate integer input",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 13,
+    "group": "Core",
+    "task": "Implement structured concurrency",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 14,
+    "group": "Core",
+    "task": "Preserve result ordering",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 15,
+    "group": "Core",
+    "task": "Add negative input tests",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 16,
+    "group": "Core",
+    "task": "Add coroutine test",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 17,
+    "group": "Core",
+    "task": "Provide CLI example",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 18,
+    "group": "Core",
+    "task": "Add module instructions",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 19,
+    "group": "Core",
+    "task": "Exercise generic transforms",
+    "status": "OPEN"
+  },
+  {
+    "id": 20,
+    "group": "Core",
+    "task": "Review cancellation behavior",
+    "status": "OPEN"
+  },
+  {
+    "id": 21,
+    "group": "Android",
+    "task": "Define SDK targets",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 22,
+    "group": "Android",
+    "task": "Configure Android plugin",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 23,
+    "group": "Android",
+    "task": "Enable Compose compiler",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 24,
+    "group": "Android",
+    "task": "Declare manifest",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 25,
+    "group": "Android",
+    "task": "Implement counter activity",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 26,
+    "group": "Android",
+    "task": "Preserve saved state",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 27,
+    "group": "Android",
+    "task": "Add reset action",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 28,
+    "group": "Android",
+    "task": "Add unit test",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 29,
+    "group": "Android",
+    "task": "Assemble debug APK",
+    "status": "OPEN"
+  },
+  {
+    "id": 30,
+    "group": "Android",
+    "task": "Run device rotation test",
+    "status": "OPEN"
+  },
+  {
+    "id": 31,
+    "group": "Multiplatform & UI",
+    "task": "Configure common source set",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 32,
+    "group": "Multiplatform & UI",
+    "task": "Implement immutable counter",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 33,
+    "group": "Multiplatform & UI",
+    "task": "Add common tests",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 34,
+    "group": "Multiplatform & UI",
+    "task": "Configure JVM target",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 35,
+    "group": "Multiplatform & UI",
+    "task": "Configure JS target",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 36,
+    "group": "Multiplatform & UI",
+    "task": "Configure opt-in iOS targets",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 37,
+    "group": "Multiplatform & UI",
+    "task": "Create browser UI",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 38,
+    "group": "Multiplatform & UI",
+    "task": "Connect shared model",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 39,
+    "group": "Multiplatform & UI",
+    "task": "Create desktop Swing UI",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 40,
+    "group": "Multiplatform & UI",
+    "task": "Validate target builds",
+    "status": "OPEN"
+  },
+  {
+    "id": 41,
+    "group": "Backend",
+    "task": "Configure Ktor",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 42,
+    "group": "Backend",
+    "task": "Implement health endpoint",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 43,
+    "group": "Backend",
+    "task": "Implement square endpoint",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 44,
+    "group": "Backend",
+    "task": "Reject malformed input",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 45,
+    "group": "Backend",
+    "task": "Reject overflow input",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 46,
+    "group": "Backend",
+    "task": "Add route tests",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 47,
+    "group": "Backend",
+    "task": "Configure service port",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 48,
+    "group": "Backend",
+    "task": "Build distribution",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 49,
+    "group": "Backend",
+    "task": "Add local run guide",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 50,
+    "group": "Backend",
+    "task": "Exercise API extensions",
+    "status": "OPEN"
+  },
+  {
+    "id": 51,
+    "group": "Data & cloud",
+    "task": "Configure SQLite",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 52,
+    "group": "Data & cloud",
+    "task": "Create schema",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 53,
+    "group": "Data & cloud",
+    "task": "Implement parameterized writes",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 54,
+    "group": "Data & cloud",
+    "task": "Implement ordered reads",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 55,
+    "group": "Data & cloud",
+    "task": "Implement batch transactions",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 56,
+    "group": "Data & cloud",
+    "task": "Test rollback",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 57,
+    "group": "Data & cloud",
+    "task": "Add environment config",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 58,
+    "group": "Data & cloud",
+    "task": "Test environment limits",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 59,
+    "group": "Data & cloud",
+    "task": "Create container recipe",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 60,
+    "group": "Data & cloud",
+    "task": "Smoke-test container",
+    "status": "OPEN"
+  },
+  {
+    "id": 61,
+    "group": "AI & automation",
+    "task": "Define provider contract",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 62,
+    "group": "AI & automation",
+    "task": "Implement offline provider",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 63,
+    "group": "AI & automation",
+    "task": "Route help command",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 64,
+    "group": "AI & automation",
+    "task": "Route echo command",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 65,
+    "group": "AI & automation",
+    "task": "Bound input size",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 66,
+    "group": "AI & automation",
+    "task": "Reject unknown commands",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 67,
+    "group": "AI & automation",
+    "task": "Test injected provider",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 68,
+    "group": "AI & automation",
+    "task": "Document credentials boundary",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 69,
+    "group": "AI & automation",
+    "task": "Define agent roles",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 70,
+    "group": "AI & automation",
+    "task": "Exercise real provider integration with consent",
+    "status": "OPEN"
+  },
+  {
+    "id": 71,
+    "group": "Games & performance",
+    "task": "Define game world",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 72,
+    "group": "Games & performance",
+    "task": "Model input states",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 73,
+    "group": "Games & performance",
+    "task": "Implement fixed step",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 74,
+    "group": "Games & performance",
+    "task": "Clamp world bounds",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 75,
+    "group": "Games & performance",
+    "task": "Implement deterministic replay",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 76,
+    "group": "Games & performance",
+    "task": "Test replay",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 77,
+    "group": "Games & performance",
+    "task": "Define checksum contract",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 78,
+    "group": "Games & performance",
+    "task": "Implement sample timing",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 79,
+    "group": "Games & performance",
+    "task": "Warm up JVM demo",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 80,
+    "group": "Games & performance",
+    "task": "Evaluate benchmark methodology",
+    "status": "OPEN"
+  },
+  {
+    "id": 81,
+    "group": "Security & CI",
+    "task": "Use HMAC-SHA256",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 82,
+    "group": "Security & CI",
+    "task": "Copy secret key material",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 83,
+    "group": "Security & CI",
+    "task": "Compare signatures safely",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 84,
+    "group": "Security & CI",
+    "task": "Test tampering",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 85,
+    "group": "Security & CI",
+    "task": "Test invalid keys",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 86,
+    "group": "Security & CI",
+    "task": "Define CI permissions",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 87,
+    "group": "Security & CI",
+    "task": "Add JVM job",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 88,
+    "group": "Security & CI",
+    "task": "Add JS job",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 89,
+    "group": "Security & CI",
+    "task": "Add Android job",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 90,
+    "group": "Security & CI",
+    "task": "Add iOS compile job",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 91,
+    "group": "Design & release",
+    "task": "Create SVG banner",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 92,
+    "group": "Design & release",
+    "task": "Create CTA graphics",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 93,
+    "group": "Design & release",
+    "task": "Create domain icons",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 94,
+    "group": "Design & release",
+    "task": "Create English README",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 95,
+    "group": "Design & release",
+    "task": "Create German README",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 96,
+    "group": "Design & release",
+    "task": "Create bilingual module docs",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 97,
+    "group": "Design & release",
+    "task": "Validate local links",
+    "status": "OPEN"
+  },
+  {
+    "id": 98,
+    "group": "Design & release",
+    "task": "Review PR diff",
+    "status": "OPEN"
+  },
+  {
+    "id": 99,
+    "group": "Design & release",
+    "task": "Record actual CI results",
+    "status": "OPEN"
+  },
+  {
+    "id": 100,
+    "group": "Design & release",
+    "task": "Approve release after evidence",
+    "status": "OPEN"
+  }
+]
