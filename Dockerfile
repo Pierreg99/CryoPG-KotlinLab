@@ -2,7 +2,7 @@ FROM gradle:8.9-jdk17 AS build
 WORKDIR /app
 COPY --chown=gradle:gradle . .
 RUN gradle :backend:installDist --no-daemon
-FROM eclipse-temurin:17-jre
+FROM eclipse-temurin:25-jre
 WORKDIR /app
 COPY --from=build /app/engineering/backend/build/install/backend/ /app/
 USER 10001:10001
