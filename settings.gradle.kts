@@ -6,6 +6,7 @@ pluginManagement {
         kotlin("js") version "2.1.21"
         id("org.jetbrains.kotlin.android") version "2.1.21"
         id("org.jetbrains.kotlin.plugin.compose") version "2.1.21"
+        id("org.jetbrains.compose") version "1.8.2"
         id("com.android.application") version "8.7.3"
         id("com.android.library") version "8.7.3"
     }
@@ -36,4 +37,9 @@ project(":web").projectDir = file("engineering/web")
 if (providers.gradleProperty("android").orNull == "true") {
     include(":android")
     project(":android").projectDir = file("engineering/android")
+}
+
+if (providers.gradleProperty("studio").orNull == "true") {
+    include(":studio")
+    project(":studio").projectDir = file("engineering/studio")
 }

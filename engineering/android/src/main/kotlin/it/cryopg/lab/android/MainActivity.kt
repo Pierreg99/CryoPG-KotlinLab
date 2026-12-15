@@ -1,5 +1,6 @@
 package it.cryopg.lab.android
 import android.os.Bundle
+import it.cryopg.lab.shared.Counter
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.compose.foundation.layout.*
@@ -10,7 +11,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 
-fun nextCount(value: Int): Int = if (value == Int.MAX_VALUE) 0 else value + 1
+fun nextCount(value: Int): Int = Counter(value).increment().value
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)

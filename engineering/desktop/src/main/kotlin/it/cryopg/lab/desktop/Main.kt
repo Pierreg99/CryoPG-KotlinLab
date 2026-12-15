@@ -1,9 +1,10 @@
 package it.cryopg.lab.desktop
 
 import javax.swing.*
+import it.cryopg.lab.shared.Counter
 import java.awt.BorderLayout
 
-fun nextCount(current: Int): Int = if (current == Int.MAX_VALUE) 0 else current + 1
+fun nextCount(current: Int): Int = Counter(current).increment().value
 fun main() = SwingUtilities.invokeLater {
     var count = 0
     val label = JLabel("Count: 0", SwingConstants.CENTER)

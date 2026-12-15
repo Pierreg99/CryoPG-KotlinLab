@@ -13,3 +13,27 @@ tasks.register("webChecks") {
     group = "verification"
     dependsOn(":multiplatform:jsNodeTest", ":web:jsBrowserDistribution")
 }
+
+/* Scope lock generation to the nine JVM examples, not untested native/JS configurations. */
+val jvmLockProjects = listOf("kotlin-core", "backend", "desktop", "data", "ai-bots", "games", "security", "testing", "devops")
+if (providers.gradleProperty("lockDependencies").orNull == "true") {
+    jvmLockProjects.forEach { name ->
+        project(":$name") {
+            dependencyLocking {
+                lockAllConfigurations()
+                lockMode.set(LockMode.STRICT)
+            }
+            tasks.register("resolveJvmLocks") {
+                group = "verification"
+                doLast {
+                    listOf("compileClasspath", "runtimeClasspath", "testCompileClasspath", "testRuntimeClasspath").forEach {
+                        configurations.getByName(it).resolve()
+                    }
+                }
+            }
+        }
+    }
+    tasks.register("resolveJvmLocks") {
+        dependsOn(jvmLockProjects.map { ":$it:resolveJvmLocks" })
+    }
+}
