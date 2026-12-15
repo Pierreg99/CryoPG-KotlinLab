@@ -1,4 +1,4 @@
-FROM gradle:8.9-jdk17 AS build
+FROM gradle:9.9-jdk17 AS build
 WORKDIR /app
 COPY --chown=gradle:gradle . .
 RUN gradle :backend:installDist --no-daemon
