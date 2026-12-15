@@ -20,8 +20,12 @@ if (providers.gradleProperty("lockDependencies").orNull == "true") {
     jvmLockProjects.forEach { name ->
         project(":$name") {
             dependencyLocking {
-                lockAllConfigurations()
                 lockMode.set(LockMode.STRICT)
+            }
+            configurations.configureEach {
+                if (name in setOf("compileClasspath", "runtimeClasspath", "testCompileClasspath", "testRuntimeClasspath")) {
+                    resolutionStrategy.activateDependencyLocking()
+                }
             }
             tasks.register("resolveJvmLocks") {
                 group = "verification"

@@ -30,18 +30,18 @@ jobs:
       - uses: gradle/actions/setup-gradle@v6
         with:
           gradle-version: '8.9'
-      - run: gradle jvmChecks --no-daemon
+      - run: gradle -PlockDependencies=true jvmChecks --no-daemon
       - name: Verify official wrapper JAR and Gradle distribution
         if: matrix.os == 'ubuntu-latest'
         run: |
           echo '498495120a03b9a6ab5d155f5de3c8f0d986a449153702fb80fc80e134484f17  gradle/wrapper/gradle-wrapper.jar' | sha256sum -c -
           ./gradlew --version
-      - name: Generate JVM dependency locks and replay offline
+      - name: Replay committed JVM locks online and offline
         if: matrix.os == 'ubuntu-latest'
         run: |
-          gradle -PlockDependencies=true resolveJvmLocks --write-locks --no-daemon
-          test -f engineering/backend/gradle.lockfile
+          gradle -PlockDependencies=true resolveJvmLocks --no-daemon
           gradle -PlockDependencies=true resolveJvmLocks --offline --no-daemon
+          git diff --exit-code -- 'engineering/**/gradle.lockfile'
       - uses: actions/upload-artifact@v4
         if: matrix.os == 'ubuntu-latest'
         with:
@@ -110,10 +110,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
-          docker compose up --build -d
           trap 'docker compose down' EXIT
+          docker compose up --build -d
           for i in $(seq 1 30); do
-            if curl -fsS http://localhost:8080/health | grep -qx ok; then exit 0; fi
+            if curl -fsS http://localhost:8080/health | grep -qx ok; then
+              test "$(curl -fsS http://localhost:8080/square/7)" = 49
+              exit 0
+            fi
             sleep 2
           done
           docker compose logs
