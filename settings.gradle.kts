@@ -1,5 +1,5 @@
 pluginManagement {
-    repositories { google(); gradlePluginPortal(); mavenCentral() }
+    repositories { mavenCentral(); google(); gradlePluginPortal() }
     plugins {
         kotlin("jvm") version "2.1.21"
         kotlin("multiplatform") version "2.1.21"
