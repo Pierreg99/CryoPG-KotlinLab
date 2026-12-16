@@ -23,7 +23,7 @@ jobs:
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-java@v4
+      - uses: actions/setup-java@v6
         with:
           distribution: temurin
           java-version: '17'
@@ -42,7 +42,7 @@ jobs:
           gradle -PlockDependencies=true resolveJvmLocks --no-daemon
           gradle -PlockDependencies=true resolveJvmLocks --offline --no-daemon
           git diff --exit-code -- 'engineering/**/gradle.lockfile'
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: matrix.os == 'ubuntu-latest'
         with:
           name: jvm-dependency-locks
@@ -63,7 +63,7 @@ jobs:
           ./gradlew -PkmpLocks=true :multiplatform:resolveKmpJvmLocks --write-locks --no-daemon
           test -s engineering/multiplatform/gradle.lockfile
           ./gradlew -PkmpLocks=true :multiplatform:resolveKmpJvmLocks --offline --no-daemon
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: matrix.os == 'ubuntu-latest'
         with:
           name: kmp-jvm-lock-candidate
@@ -74,7 +74,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-java@v4
+      - uses: actions/setup-java@v6
         with:
           distribution: temurin
           java-version: '17'
@@ -86,7 +86,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-java@v4
+      - uses: actions/setup-java@v6
         with:
           distribution: temurin
           java-version: '17'
@@ -110,12 +110,12 @@ jobs:
         run: bash scripts/retry-maven-429.sh ./gradlew -Pandroid=true :android:assembleDebugAndroidTest --no-daemon
       - name: Record APK checksum
         run: sha256sum engineering/android/build/outputs/apk/debug/*.apk > android-apk.sha256
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: android-apk-checksum
           path: android-apk.sha256
           if-no-files-found: error
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: android-debug
           path: engineering/android/build/outputs/apk/debug/*.apk
@@ -124,7 +124,7 @@ jobs:
     runs-on: macos-15
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-java@v4
+      - uses: actions/setup-java@v6
         with:
           distribution: temurin
           java-version: '17'
