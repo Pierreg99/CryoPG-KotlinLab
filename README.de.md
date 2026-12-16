@@ -1,10 +1,21 @@
 ![CryoPG KotlinLab Engineering Masterclass](assets/banner.svg)
 
-# CryoPG KotlinLab · ASTRA
+# Kotlin-OM · ASTRA
 
 [![Schnellstart](assets/cta/start.svg)](docs/de/quickstart.md) [![100 Phases](assets/cta/roadmap.svg)](masterclass/README.md) [![Agent Team](assets/cta/agents.svg)](.agents/README.md) [![English](assets/cta/en.svg)](README.md)
 
-Ein Kotlin-Engineering-Labor mit zwölf Lernbereichen, ausführbaren Referenzbeispielen und einem 100-Phasen-Lernplan. Entwicklungsstand: initiale Implementierung; Build- und Laufzeitnachweise stehen bis zur erfolgreichen CI aus.
+Ein Kotlin-Engineering-Labor mit zwölf Lernbereichen, ausführbaren Referenzbeispielen und einem 100-Phasen-Lernplan. Der Nachweisstand steht im Cockpit; die vollständige Phasenabnahme ist von der CI getrennt.
+
+
+## ASTRA · Projektcockpit
+
+[![Open ROADMAP: 100 phases / Phasen](assets/cockpit/roadmap.svg)](masterclass/README.md) [![Open PROGRESS: Evidence / Nachweise](assets/cockpit/progress.svg)](docs/operations/PROGRESS.md) [![Open PLAN: Next gates / Etappen](assets/cockpit/plan.svg)](docs/operations/PLAN.md)
+
+[![Open HANDOFF: Engineering transfer](assets/cockpit/handoff.svg)](docs/operations/HANDOFF.md) [![Open HANDOVER: Runbook / Betrieb](assets/cockpit/handover.svg)](docs/operations/HANDOVER.md)
+
+[ROADMAP](masterclass/README.md) · [PROGRESS](docs/operations/PROGRESS.md) · [PLAN](docs/operations/PLAN.md) · [HANDOFF](docs/operations/HANDOFF.md) · [HANDOVER](docs/operations/HANDOVER.md)
+
+**Nachweisstand:** 7/7 CI-Jobs am Hauptbranch-Commit `87a33d8` ([CI run 49732322593](https://github.com/Pierreg99/Kotlin-OM/actions/runs/49732322593)). 6 historisch abgenommene Phasen · 88 implementiert, Abnahme offen · 6 offen. Keine vollständige Release-Freigabe.
 
 ## Entwicklungsbereiche
 
@@ -41,4 +52,4 @@ Android benötigt SDK 35; iOS benötigt macOS/Xcode. Android- und iOS-Checks sin
 
 [Compose Desktop Studio](engineering/studio/README.md) · [Masterclass-Übung](masterclass/wave-03-de.md)
 
-Offizieller Gradle-Wrapper enthalten; neue Prüfungen warten auf CI.
+Offizieller Gradle-Wrapper enthalten. Siehe [Wave-06-Nachweise](docs/wave-06-evidence.md) und [Fortschritt](docs/operations/PROGRESS.md).

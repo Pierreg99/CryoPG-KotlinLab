@@ -1,10 +1,21 @@
 ![CryoPG KotlinLab Engineering Masterclass](assets/banner.svg)
 
-# CryoPG KotlinLab · ASTRA
+# Kotlin-OM · ASTRA
 
 [![Quickstart](assets/cta/start.svg)](docs/en/quickstart.md) [![100 Phases](assets/cta/roadmap.svg)](masterclass/README.md) [![Agent Team](assets/cta/agents.svg)](.agents/README.md) [![Deutsch](assets/cta/de.svg)](README.de.md)
 
-A Kotlin engineering lab with twelve learning domains, runnable reference examples and a 100-phase curriculum. Status: initial implementation; build and runtime evidence pending successful CI.
+A Kotlin engineering lab with twelve learning domains, runnable reference examples and a 100-phase curriculum. See the dated evidence snapshot below; full phase acceptance is separate from CI.
+
+
+## ASTRA · Project cockpit
+
+[![Open ROADMAP: 100 phases / Phasen](assets/cockpit/roadmap.svg)](masterclass/README.md) [![Open PROGRESS: Evidence / Nachweise](assets/cockpit/progress.svg)](docs/operations/PROGRESS.md) [![Open PLAN: Next gates / Etappen](assets/cockpit/plan.svg)](docs/operations/PLAN.md)
+
+[![Open HANDOFF: Engineering transfer](assets/cockpit/handoff.svg)](docs/operations/HANDOFF.md) [![Open HANDOVER: Runbook / Betrieb](assets/cockpit/handover.svg)](docs/operations/HANDOVER.md)
+
+[ROADMAP](masterclass/README.md) · [PROGRESS](docs/operations/PROGRESS.md) · [PLAN](docs/operations/PLAN.md) · [HANDOFF](docs/operations/HANDOFF.md) · [HANDOVER](docs/operations/HANDOVER.md)
+
+**Evidence snapshot:** 7/7 CI jobs at main commit `87a33d8` ([CI run 49732322593](https://github.com/Pierreg99/Kotlin-OM/actions/runs/49732322593)). 6 historically verified phases · 88 implemented, acceptance pending · 6 open. No full release approval.
 
 ## Engineering cockpit
 
@@ -41,4 +52,4 @@ Android requires SDK 35; iOS requires macOS/Xcode. Android and iOS checks are op
 
 [Compose Desktop Studio](engineering/studio/README.md) · [Masterclass exercise](masterclass/wave-03-en.md)
 
-Official Gradle wrapper included; new gates await CI.
+Official Gradle wrapper included. See [Wave 06 evidence](docs/wave-06-evidence.md) and [current progress](docs/operations/PROGRESS.md).
