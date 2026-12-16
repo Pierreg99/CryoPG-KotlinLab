@@ -7,3 +7,7 @@ Observed Linux JVM job 153198348163 succeeded including graphical StudioUiTest u
 ProgrammingULTRA-OM is the independent hub; Kotlin-OM retains source ownership. No cross-repo writes from runtime or automated merge. All 100 phases remain evidence-gated.
 
 DE: Kotlin-Android und AGP wieder auf gemeinsamen Stand gebracht. Grafischer Studio-Test und KMP-JVM-Lock-Replay am Basiscommit erfolgreich; Android-Gerätetests und neue CI noch nicht abgenommen.
+
+## Imported KMP lock
+
+Downloaded artifact 16969045854, ZIP SHA256 c160cc2810defcffe0e1bb5f0de0209ebcaadbf719f180cf0a1f1920fb6ae157 independently matched. Extracted gradle.lockfile Git blob 98a08b5382d9ef6e77e0b19ce345d9d8188b3e0f; created GitHub blob matched exactly. CI now replays checked-in JVM KMP lock online/offline without --write-locks. New revision not yet tested. Nine earlier JVM locks retained.
