@@ -8,7 +8,7 @@ pluginManagement {
         id("org.jetbrains.kotlin.plugin.compose") version "2.1.21"
         id("org.jetbrains.compose") version "1.8.2"
         id("com.android.application") version "8.7.3"
-        id("com.android.library") version "8.7.3"
+        id("com.android.library") version "9.5.3"
     }
 }
 rootProject.name = "CryoPG-KotlinLab"
