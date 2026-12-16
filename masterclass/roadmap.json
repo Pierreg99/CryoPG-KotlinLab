@@ -111,15 +111,15 @@
     "id": 19,
     "group": "Core",
     "task": "Exercise generic transforms",
-    "status": "IMPLEMENTED_UNVERIFIED",
-    "evidence": "Wave 04 generic transform and empty-list tests authored; CI pending."
+    "status": "VERIFIED_AT_BASELINE",
+    "evidence": "Run 49448797434 JVM jobs successful; new core tests executed on Linux."
   },
   {
     "id": 20,
     "group": "Core",
     "task": "Review cancellation behavior",
-    "status": "IMPLEMENTED_UNVERIFIED",
-    "evidence": "Wave 04 sibling-cancellation test authored; CI pending."
+    "status": "VERIFIED_AT_BASELINE",
+    "evidence": "Run 49448797434 JVM jobs successful; new core tests executed on Linux."
   },
   {
     "id": 21,
@@ -180,7 +180,8 @@
     "id": 30,
     "group": "Android",
     "task": "Run device rotation test",
-    "status": "OPEN"
+    "status": "IMPLEMENTED_UNVERIFIED",
+    "evidence": "Wave 05 Android rotation/recreation instrumentation tests authored; device execution pending."
   },
   {
     "id": 31,
@@ -360,7 +361,8 @@
     "id": 60,
     "group": "Data & cloud",
     "task": "Smoke-test container",
-    "status": "OPEN"
+    "status": "VERIFIED_AT_BASELINE",
+    "evidence": "Run 49448797434 container job 152216776775 succeeded with API smoke checks."
   },
   {
     "id": 61,

@@ -24,8 +24,8 @@ IMPLEMENTED_UNVERIFIED = source artifact authored, runtime proof pending. OPEN =
 | 016 | Core | Add coroutine test | IMPLEMENTED_UNVERIFIED |
 | 017 | Core | Provide CLI example | IMPLEMENTED_UNVERIFIED |
 | 018 | Core | Add module instructions | IMPLEMENTED_UNVERIFIED |
-| 019 | Core | Exercise generic transforms | IMPLEMENTED_UNVERIFIED |
-| 020 | Core | Review cancellation behavior | IMPLEMENTED_UNVERIFIED |
+| 019 | Core | Exercise generic transforms | VERIFIED_AT_BASELINE |
+| 020 | Core | Review cancellation behavior | VERIFIED_AT_BASELINE |
 | 021 | Android | Define SDK targets | IMPLEMENTED_UNVERIFIED |
 | 022 | Android | Configure Android plugin | IMPLEMENTED_UNVERIFIED |
 | 023 | Android | Enable Compose compiler | IMPLEMENTED_UNVERIFIED |
@@ -35,7 +35,7 @@ IMPLEMENTED_UNVERIFIED = source artifact authored, runtime proof pending. OPEN =
 | 027 | Android | Add reset action | IMPLEMENTED_UNVERIFIED |
 | 028 | Android | Add unit test | IMPLEMENTED_UNVERIFIED |
 | 029 | Android | Assemble debug APK | VERIFIED_AT_BASELINE |
-| 030 | Android | Run device rotation test | OPEN |
+| 030 | Android | Run device rotation test | IMPLEMENTED_UNVERIFIED |
 | 031 | Multiplatform & UI | Configure common source set | IMPLEMENTED_UNVERIFIED |
 | 032 | Multiplatform & UI | Implement immutable counter | IMPLEMENTED_UNVERIFIED |
 | 033 | Multiplatform & UI | Add common tests | IMPLEMENTED_UNVERIFIED |
@@ -65,7 +65,7 @@ IMPLEMENTED_UNVERIFIED = source artifact authored, runtime proof pending. OPEN =
 | 057 | Data & cloud | Add environment config | IMPLEMENTED_UNVERIFIED |
 | 058 | Data & cloud | Test environment limits | IMPLEMENTED_UNVERIFIED |
 | 059 | Data & cloud | Create container recipe | IMPLEMENTED_UNVERIFIED |
-| 060 | Data & cloud | Smoke-test container | OPEN |
+| 060 | Data & cloud | Smoke-test container | VERIFIED_AT_BASELINE |
 | 061 | AI & automation | Define provider contract | IMPLEMENTED_UNVERIFIED |
 | 062 | AI & automation | Implement offline provider | IMPLEMENTED_UNVERIFIED |
 | 063 | AI & automation | Route help command | IMPLEMENTED_UNVERIFIED |
