@@ -57,16 +57,17 @@ jobs:
         run: |
           command -v xvfb-run
           xvfb-run -a ./gradlew -Pstudio=true -PstudioUi=true :studio:test --tests '*StudioUiTest' --no-daemon
-      - name: Generate and replay experimental KMP JVM locks
+      - name: Replay committed KMP JVM locks
         if: matrix.os == 'ubuntu-latest'
         run: |
-          ./gradlew -PkmpLocks=true :multiplatform:resolveKmpJvmLocks --write-locks --no-daemon
+          ./gradlew -PkmpLocks=true :multiplatform:resolveKmpJvmLocks --no-daemon
           test -s engineering/multiplatform/gradle.lockfile
           ./gradlew -PkmpLocks=true :multiplatform:resolveKmpJvmLocks --offline --no-daemon
+          git diff --exit-code -- engineering/multiplatform/gradle.lockfile
       - uses: actions/upload-artifact@v7
         if: matrix.os == 'ubuntu-latest'
         with:
-          name: kmp-jvm-lock-candidate
+          name: kmp-jvm-locks
           path: engineering/multiplatform/gradle.lockfile
           if-no-files-found: error
           retention-days: 7
