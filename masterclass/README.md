@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Machine-readable ledger](roadmap.json)
 
-IMPLEMENTED_UNVERIFIED = source artifact authored, runtime proof pending. OPEN = exercise, validation or release action pending. / Implementiert ohne Laufzeitnachweis bzw. offen. This is not a claim that 100 phases have passed.
+IMPLEMENTED_UNVERIFIED = source artifact authored, runtime proof pending. OPEN = exercise, validation or release action pending. / Implementiert ohne Laufzeitnachweis bzw. offen. VERIFIED_AT_BASELINE = observed proof at a named prior commit; rerun after changes. / Nachweis am genannten früheren Commit, erneute Prüfung nach Änderungen. This is not a claim that 100 phases have passed.
 
 | Phase | Mission | Work item | Status |
 |---|---|---|---|
@@ -24,8 +24,8 @@ IMPLEMENTED_UNVERIFIED = source artifact authored, runtime proof pending. OPEN =
 | 016 | Core | Add coroutine test | IMPLEMENTED_UNVERIFIED |
 | 017 | Core | Provide CLI example | IMPLEMENTED_UNVERIFIED |
 | 018 | Core | Add module instructions | IMPLEMENTED_UNVERIFIED |
-| 019 | Core | Exercise generic transforms | OPEN |
-| 020 | Core | Review cancellation behavior | OPEN |
+| 019 | Core | Exercise generic transforms | IMPLEMENTED_UNVERIFIED |
+| 020 | Core | Review cancellation behavior | IMPLEMENTED_UNVERIFIED |
 | 021 | Android | Define SDK targets | IMPLEMENTED_UNVERIFIED |
 | 022 | Android | Configure Android plugin | IMPLEMENTED_UNVERIFIED |
 | 023 | Android | Enable Compose compiler | IMPLEMENTED_UNVERIFIED |
@@ -34,7 +34,7 @@ IMPLEMENTED_UNVERIFIED = source artifact authored, runtime proof pending. OPEN =
 | 026 | Android | Preserve saved state | IMPLEMENTED_UNVERIFIED |
 | 027 | Android | Add reset action | IMPLEMENTED_UNVERIFIED |
 | 028 | Android | Add unit test | IMPLEMENTED_UNVERIFIED |
-| 029 | Android | Assemble debug APK | OPEN |
+| 029 | Android | Assemble debug APK | VERIFIED_AT_BASELINE |
 | 030 | Android | Run device rotation test | OPEN |
 | 031 | Multiplatform & UI | Configure common source set | IMPLEMENTED_UNVERIFIED |
 | 032 | Multiplatform & UI | Implement immutable counter | IMPLEMENTED_UNVERIFIED |
@@ -102,7 +102,7 @@ IMPLEMENTED_UNVERIFIED = source artifact authored, runtime proof pending. OPEN =
 | 094 | Design & release | Create English README | IMPLEMENTED_UNVERIFIED |
 | 095 | Design & release | Create German README | IMPLEMENTED_UNVERIFIED |
 | 096 | Design & release | Create bilingual module docs | IMPLEMENTED_UNVERIFIED |
-| 097 | Design & release | Validate local links | OPEN |
+| 097 | Design & release | Validate local links | VERIFIED_AT_BASELINE |
 | 098 | Design & release | Review PR diff | OPEN |
-| 099 | Design & release | Record actual CI results | OPEN |
+| 099 | Design & release | Record actual CI results | VERIFIED_AT_BASELINE |
 | 100 | Design & release | Approve release after evidence | OPEN |

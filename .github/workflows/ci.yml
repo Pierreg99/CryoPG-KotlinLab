@@ -30,7 +30,28 @@ jobs:
       - uses: gradle/actions/setup-gradle@v6
         with:
           gradle-version: '8.9'
-      - run: gradle jvmChecks --no-daemon
+      - run: gradle -PlockDependencies=true jvmChecks --no-daemon
+      - name: Verify official wrapper JAR and Gradle distribution
+        if: matrix.os == 'ubuntu-latest'
+        run: |
+          echo '498495120a03b9a6ab5d155f5de3c8f0d986a449153702fb80fc80e134484f17  gradle/wrapper/gradle-wrapper.jar' | sha256sum -c -
+          ./gradlew --version
+      - name: Replay committed JVM locks online and offline
+        if: matrix.os == 'ubuntu-latest'
+        run: |
+          gradle -PlockDependencies=true resolveJvmLocks --no-daemon
+          gradle -PlockDependencies=true resolveJvmLocks --offline --no-daemon
+          git diff --exit-code -- 'engineering/**/gradle.lockfile'
+      - uses: actions/upload-artifact@v4
+        if: matrix.os == 'ubuntu-latest'
+        with:
+          name: jvm-dependency-locks
+          path: engineering/**/gradle.lockfile
+          if-no-files-found: error
+          retention-days: 7
+      - name: Compile and test opt-in Compose Studio
+        if: matrix.os == 'ubuntu-latest'
+        run: gradle -Pstudio=true :studio:test :studio:jar --no-daemon
   js:
     runs-on: ubuntu-latest
     steps:
@@ -54,7 +75,17 @@ jobs:
       - uses: gradle/actions/setup-gradle@v6
         with:
           gradle-version: '8.9'
-      - run: sdkmanager "platforms;android-35" "build-tools;34.0.0"
+      - name: Validate runner Android SDK and install missing stable packages
+        shell: bash
+        run: |
+          set -euo pipefail
+          sdk="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-/usr/local/lib/android/sdk}}"
+          manager="$sdk/cmdline-tools/latest/bin/sdkmanager"
+          test -x "$manager" || { echo "Runner SDK manager missing: $manager"; exit 1; }
+          test -f "$sdk/platforms/android-35/android.jar" || "$manager" --sdk_root="$sdk" "platforms;android-35"
+          test -x "$sdk/build-tools/35.0.0/aapt2" || "$manager" --sdk_root="$sdk" "build-tools;35.0.0"
+          echo "ANDROID_HOME=$sdk" >> "$GITHUB_ENV"
+          echo "ANDROID_SDK_ROOT=$sdk" >> "$GITHUB_ENV"
       - run: gradle -Pandroid=true :android:testDebugUnitTest :android:assembleDebug --no-daemon
       - uses: actions/upload-artifact@v4
         with:
@@ -72,16 +103,20 @@ jobs:
       - uses: gradle/actions/setup-gradle@v6
         with:
           gradle-version: '8.9'
-      - run: gradle -Pios=true :multiplatform:compileKotlinIosSimulatorArm64 --no-daemon
+      - name: Compile and run native iOS simulator tests
+        run: gradle -Pios=true :multiplatform:iosSimulatorArm64Test --no-daemon
   container:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - run: |
-          docker compose up --build -d
           trap 'docker compose down' EXIT
+          docker compose up --build -d
           for i in $(seq 1 30); do
-            if curl -fsS http://localhost:8080/health | grep -qx ok; then exit 0; fi
+            if curl -fsS http://localhost:8080/health | grep -qx ok; then
+              test "$(curl -fsS http://localhost:8080/square/7)" = 49
+              exit 0
+            fi
             sleep 2
           done
           docker compose logs

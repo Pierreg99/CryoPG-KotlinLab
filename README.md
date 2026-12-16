@@ -36,3 +36,9 @@ gradle :backend:run
 [Architecture](docs/en/architecture.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Agent contract](AGENTS.md)
 
 Android requires SDK 35; iOS requires macOS/Xcode. Android and iOS checks are opt-in. Desktop uses Swing; web uses Kotlin/JS. AI demo is offline. No production release, device or security audit is asserted. No license added without owner decision.
+
+## Wave 03
+
+[Compose Desktop Studio](engineering/studio/README.md) · [Masterclass exercise](masterclass/wave-03-en.md)
+
+Official Gradle wrapper included; new gates await CI.

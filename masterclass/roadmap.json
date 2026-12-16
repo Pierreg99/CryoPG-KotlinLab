@@ -111,13 +111,15 @@
     "id": 19,
     "group": "Core",
     "task": "Exercise generic transforms",
-    "status": "OPEN"
+    "status": "IMPLEMENTED_UNVERIFIED",
+    "evidence": "Wave 04 generic transform and empty-list tests authored; CI pending."
   },
   {
     "id": 20,
     "group": "Core",
     "task": "Review cancellation behavior",
-    "status": "OPEN"
+    "status": "IMPLEMENTED_UNVERIFIED",
+    "evidence": "Wave 04 sibling-cancellation test authored; CI pending."
   },
   {
     "id": 21,
@@ -171,7 +173,8 @@
     "id": 29,
     "group": "Android",
     "task": "Assemble debug APK",
-    "status": "OPEN"
+    "status": "VERIFIED_AT_BASELINE",
+    "evidence": "Run 49448119110 Android job 152214469570 succeeded; artifact 16836364057."
   },
   {
     "id": 30,
@@ -579,7 +582,8 @@
     "id": 97,
     "group": "Design & release",
     "task": "Validate local links",
-    "status": "OPEN"
+    "status": "VERIFIED_AT_BASELINE",
+    "evidence": "Run 49448119110 docs job 152214469184 succeeded."
   },
   {
     "id": 98,
@@ -591,7 +595,8 @@
     "id": 99,
     "group": "Design & release",
     "task": "Record actual CI results",
-    "status": "OPEN"
+    "status": "VERIFIED_AT_BASELINE",
+    "evidence": "Run 49448119110 observed job results documented in docs/wave-04-evidence.md."
   },
   {
     "id": 100,
