@@ -52,6 +52,24 @@ jobs:
       - name: Compile and test opt-in Compose Studio
         if: matrix.os == 'ubuntu-latest'
         run: gradle -Pstudio=true :studio:test :studio:jar --no-daemon
+      - name: Execute Studio graphical interaction test
+        if: matrix.os == 'ubuntu-latest'
+        run: |
+          command -v xvfb-run
+          xvfb-run -a ./gradlew -Pstudio=true -PstudioUi=true :studio:test --tests '*StudioUiTest' --no-daemon
+      - name: Generate and replay experimental KMP JVM locks
+        if: matrix.os == 'ubuntu-latest'
+        run: |
+          ./gradlew -PkmpLocks=true :multiplatform:resolveKmpJvmLocks --write-locks --no-daemon
+          test -s engineering/multiplatform/gradle.lockfile
+          ./gradlew -PkmpLocks=true :multiplatform:resolveKmpJvmLocks --offline --no-daemon
+      - uses: actions/upload-artifact@v7
+        if: matrix.os == 'ubuntu-latest'
+        with:
+          name: kmp-jvm-lock-candidate
+          path: engineering/multiplatform/gradle.lockfile
+          if-no-files-found: error
+          retention-days: 7
   js:
     runs-on: ubuntu-latest
     steps:
@@ -86,7 +104,17 @@ jobs:
           test -x "$sdk/build-tools/35.0.0/aapt2" || "$manager" --sdk_root="$sdk" "build-tools;35.0.0"
           echo "ANDROID_HOME=$sdk" >> "$GITHUB_ENV"
           echo "ANDROID_SDK_ROOT=$sdk" >> "$GITHUB_ENV"
-      - run: gradle -Pandroid=true :android:testDebugUnitTest :android:assembleDebug --no-daemon
+      - name: Build Android with one bounded HTTP 429 retry
+        run: bash scripts/retry-maven-429.sh ./gradlew -Pandroid=true :android:testDebugUnitTest :android:assembleDebug --no-daemon
+      - name: Compile Android instrumentation APK
+        run: bash scripts/retry-maven-429.sh ./gradlew -Pandroid=true :android:assembleDebugAndroidTest --no-daemon
+      - name: Record APK checksum
+        run: sha256sum engineering/android/build/outputs/apk/debug/*.apk > android-apk.sha256
+      - uses: actions/upload-artifact@v7
+        with:
+          name: android-apk-checksum
+          path: android-apk.sha256
+          if-no-files-found: error
       - uses: actions/upload-artifact@v7
         with:
           name: android-debug
