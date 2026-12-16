@@ -42,7 +42,7 @@ jobs:
           gradle -PlockDependencies=true resolveJvmLocks --no-daemon
           gradle -PlockDependencies=true resolveJvmLocks --offline --no-daemon
           git diff --exit-code -- 'engineering/**/gradle.lockfile'
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: matrix.os == 'ubuntu-latest'
         with:
           name: jvm-dependency-locks
@@ -87,7 +87,7 @@ jobs:
           echo "ANDROID_HOME=$sdk" >> "$GITHUB_ENV"
           echo "ANDROID_SDK_ROOT=$sdk" >> "$GITHUB_ENV"
       - run: gradle -Pandroid=true :android:testDebugUnitTest :android:assembleDebug --no-daemon
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: android-debug
           path: engineering/android/build/outputs/apk/debug/*.apk
